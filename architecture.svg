@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Arial, sans-serif">
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#14211c">My Cloud Portfolio – Architecture</text>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#0e7c66"/></marker></defs>
+<g stroke="#0e7c66" stroke-width="2.5" fill="#eaf5f1">
+<rect x="30" y="90" width="150" height="80" rx="8"/>
+<rect x="240" y="90" width="150" height="80" rx="8"/>
+<rect x="450" y="90" width="170" height="80" rx="8"/>
+<rect x="680" y="90" width="190" height="80" rx="8"/>
+</g>
+<g fill="none" stroke="#0e7c66" stroke-width="2.5" marker-end="url(#a)">
+<line x1="180" y1="130" x2="238" y2="130"/><line x1="390" y1="130" x2="448" y2="130"/><line x1="620" y1="130" x2="678" y2="130"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#14211c" font-weight="bold">
+<text x="105" y="126">Me</text><text x="315" y="126">GitHub repo</text><text x="535" y="126">GitHub Actions</text><text x="775" y="126">GitHub Pages</text>
+</g>
+<g font-size="13" text-anchor="middle" fill="#4d5f57">
+<text x="105" y="148">edit code, commit</text><text x="315" y="148">branch main</text><text x="535" y="148">deploy.yml workflow</text><text x="775" y="148">static hosting + HTTPS</text>
+<text x="210" y="115">git push</text><text x="420" y="115">on push</text><text x="650" y="115">publish</text>
+</g>
+<text x="30" y="205" font-size="13" fill="#4d5f57">Changes go through a feature branch and a pull request, then merge into main.</text>
+<rect x="680" y="230" width="190" height="50" rx="8" fill="#fff" stroke="#14211c" stroke-width="2"/>
+<text x="775" y="260" font-size="15" font-weight="bold" text-anchor="middle" fill="#14211c">Visitor's browser</text>
+<line x1="775" y1="228" x2="775" y2="172" stroke="#14211c" stroke-width="2" marker-end="url(#a)"/>
+<text x="765" y="210" font-size="13" text-anchor="end" fill="#4d5f57">HTTPS request</text>
+<line x1="40" y1="310" x2="860" y2="310" stroke="#cdd8d2" stroke-width="2"/>
+<text x="40" y="342" font-size="18" font-weight="bold" fill="#14211c">Why GitHub Pages and not a VM?</text>
+<g font-size="15" fill="#14211c">
+<text x="40" y="376">1. The site is static, so there is no server, OS or runtime to patch or secure.</text>
+<text x="40" y="404">2. It is free for public repos, while a VM is billed per hour even when idle.</text>
+<text x="40" y="432">3. Every push deploys automatically with HTTPS included; a VM needs manual setup.</text>
+</g>
+</svg>

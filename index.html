@@ -1,1 +1,90 @@
-<h1>Welcome to My New Website</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdelwhab Hassan – My Cloud Portfolio</title>
+<meta name="description" content="Personal portfolio of Abdelwhab Hassan, a student learning cloud and DevOps. Hosted on GitHub Pages and deployed with GitHub Actions.">
+<style>
+:root{--bg:#f2f5f3;--ink:#14211c;--muted:#4d5f57;--line:#cdd8d2;--accent:#0e7c66;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#101a16;--ink:#e8f0ec;--muted:#9db0a7;--line:#2a3b34;--accent:#4fd1b0;--card:#16231e}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--accent)}
+.hero{padding:4rem 0 3rem}
+h1{font:700 clamp(2.4rem,7vw,3.8rem)/1.1 Georgia,"Times New Roman",serif;margin:0 0 1rem}
+.lead{font-size:1.2rem;color:var(--muted);max-width:34em;margin:0 0 1.75rem}
+.status{display:inline-flex;gap:.6rem;align-items:center;border:1px solid var(--line);background:var(--card);padding:.5rem .9rem;border-radius:6px;font:.9rem ui-monospace,Consolas,monospace}
+.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent)}
+section{padding:2.5rem 0;border-top:1px solid var(--line)}
+h2{font:700 1.8rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 1rem}
+.proj{display:grid;gap:1rem}
+.proj article{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1.1rem 1.25rem}
+.proj h3{margin:0 0 .3rem;font-size:1.1rem}
+.proj p{margin:0;color:var(--muted)}
+.tag{font:.85rem ui-monospace,Consolas,monospace;color:var(--accent)}
+ul.contact{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer{padding:2rem 1.25rem 3rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main">
+    <a href="#about">About me</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="hero">
+    <h1>Abdelwhab Hassan</h1>
+    <p class="lead">A computer science student learning cloud and DevOps. This site is my cloud portfolio: every push to the main branch publishes it automatically.</p>
+    <span class="status"><span class="dot" aria-hidden="true"></span>push to main, then build, then live</span>
+  </div>
+</header>
+<main>
+  <section id="about">
+    <h2>About me</h2>
+    <p>I study Data Science and I like building small, working programs. I write C++ desktop apps, I run Linux in virtual machines, and in the MCC HUE Cloud &amp; DevOps course I am learning Git, CI/CD and cloud hosting.</p>
+    <p>I chose GitHub Pages for this site because it is free, needs no server to maintain, and redeploys by itself when I push code.</p>
+  </section>
+    <section id="projects">
+    <h2>Projects</h2>
+    <div class="proj">
+      <article>
+        <h3>Study-Time Performance Analyzer</h3>
+        <p class="tag">C++ · Win32 · Calculus mini-project</p>
+        <p>A desktop program that analyzes how study time relates to performance.</p>
+      </article>
+      <article>
+        <h3>Number System Converter</h3>
+        <p class="tag">C++ · Win32 · CS101</p>
+        <p>Converts numbers between number systems in a Windows GUI.</p>
+      </article>
+      <article>
+        <h3>Tic-Tac-Toe</h3>
+        <p class="tag">C++ · Win32 · team project</p>
+        <p>A two-player XO game built with a team, with a written report.</p>
+      </article>
+      <article>
+        <h3>Cloud Portfolio (this site)</h3>
+        <p class="tag">HTML · GitHub Pages · GitHub Actions</p>
+        <p>A static site deployed by a workflow. See the <a href="architecture.svg">architecture sketch</a>.</p>
+      </article>
+    </div>
+  </section>
+    <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li>GitHub: <a href="https://github.com/ggga8633-sys">github.com/ggga8633-sys</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/abdelwhab-hassan-a41b85438">linkedin.com/in/abdelwhab-hassan-a41b85438</a></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
